@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test" parallel="classes">
+    <classes>
+      <class name="Basics.CreatingDependency2"/>
+      <class name="Basics.Prioritization"/>
+      <class name="Basics.TestCase11"/>
+      <class name="ddt.OddAndEven"/>
+      <class name="Basics.CreatingDependency"/>
+      <class name="ddt.DiffrentData"/>
+      <class name="Basics.HybridClass"/>
+      <class name="Basics.IgnoreTestScript"/>
+      <class name="Basics.TestNgMainMethod"/>
+      <class name="ddt.DataProviderAndDDT2"/>
+      <class name="ddt.RealTimeProperties"/>
+      <class name="ddt.CountOfCharacter"/>
+      <class name="ddt.PrimeNumber"/>
+      <class name="TestNgFeatures.CrossBrowserTesting"/>
+      <class name="Basics.ChronologicalOrderConfigAnnotation"/>
+      <class name="Basics.OrangeHrm"/>
+      <class name="TestNgFeatures.TestCase1"/>
+      <class name="ddt.ReverseString"/>
+      <class name="ddt.RemoveDuplicate"/>
+      <class name="ddt.ReadTheProperties"/>
+      <class name="ddt.DataProviderAndDDT"/>
+      <class name="ddt.ReadFromExcel"/>
+      <class name="Basics.TestCase1"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
